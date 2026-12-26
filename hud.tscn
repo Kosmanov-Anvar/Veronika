@@ -1,28 +1,6 @@
 [gd_scene format=3 uid="uid://dtidcxj68jda0"]
 
 [ext_resource type="Script" uid="uid://bch6bmjyxhmo6" path="res://hud.gd" id="1_37p78"]
-[ext_resource type="PackedScene" uid="uid://cqx4dp4gg5bi3" path="res://main.tscn" id="2_64ctp"]
-
-[sub_resource type="FontFile" id="FontFile_sweqy"]
-cache/0/variation_coordinates = {}
-cache/0/face_index = 0
-cache/0/embolden = 0.0
-cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
-cache/0/spacing_top = 0
-cache/0/spacing_bottom = 0
-cache/0/spacing_space = 0
-cache/0/spacing_glyph = 0
-cache/0/baseline_offset = 0.0
-cache/0/16/0/ascent = 0.0
-cache/0/16/0/descent = 0.0
-cache/0/16/0/underline_position = 0.0
-cache/0/16/0/underline_thickness = 0.0
-cache/0/16/0/scale = 1.0
-cache/0/64/0/ascent = 0.0
-cache/0/64/0/descent = 0.0
-cache/0/64/0/underline_position = 0.0
-cache/0/64/0/underline_thickness = 0.0
-cache/0/64/0/scale = 1.0
 
 [node name="HUD" type="CanvasLayer" unique_id=528840491]
 script = ExtResource("1_37p78")
@@ -39,7 +17,6 @@ offset_right = 20.0
 offset_bottom = 43.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = SubResource("FontFile_sweqy")
 theme_override_font_sizes/font_size = 64
 text = "0"
 horizontal_alignment = 1
@@ -79,8 +56,6 @@ text = "Start"
 [node name="MessageTimer" type="Timer" parent="." unique_id=1195004334]
 wait_time = 2.0
 one_shot = true
-
-[node name="Main" parent="." unique_id=278158128 instance=ExtResource("2_64ctp")]
 
 [connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
 [connection signal="timeout" from="MessageTimer" to="." method="_on_message_timer_timeout"]
